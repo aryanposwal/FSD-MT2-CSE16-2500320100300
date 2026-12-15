@@ -1,0 +1,31 @@
+{
+  "name": "fsd-mt2",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000F\u0000S\u0000D\u0000-\u0000M\u0000T\u00002\u0000-\u0000C\u0000S\u0000E\u00001\u00006\u0000-\u00002\u00005\u00000\u00000\u00003\u00002\u00000\u00001\u00000\u00000\u00003\u00000\u00000\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aryanposwal/FSD-MT2-CSE16-2500320100300.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aryanposwal/FSD-MT2-CSE16-2500320100300/issues"
+  },
+  "homepage": "https://github.com/aryanposwal/FSD-MT2-CSE16-2500320100300#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0",
+    "mongoose": "^9.13.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
