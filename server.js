@@ -1,9 +1,13 @@
 
 const express = require("express");
 const dotenv = require("dotenv");
-const connectDB = require("./config/db");
 
 dotenv.config();
+
+const connectDB = require("./config/db");
+const cartRoutes = require("./routes/cartroutes");
+const orderRoutes = require("./routes/orderroutes");
+const productRoutes = require("./routes/productroutes");
 
 const app = express();
 
@@ -15,8 +19,14 @@ app.get("/", (req, res) => {
     res.send("E-Commerce Management API is Running");
 });
 
-// Product routes
-app.use("/api/products", require("./routes/productroutes"));
+// Module 1: Product routes
+app.use("/api/products", productRoutes);
+
+// Module 2: Cart routes
+app.use("/api/cart", cartRoutes);
+
+// Module 3: Order routes
+app.use("/api/orders", orderRoutes);
 
 // Start server after database connection
 const PORT = process.env.PORT || 5000;
